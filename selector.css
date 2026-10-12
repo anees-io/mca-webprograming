@@ -1,0 +1,15 @@
+
+p{
+  color:yellow;
+  background-color:red;
+  padding: 3px;
+}
+.p1{
+  color:green;
+  background-color:antiquewhite;
+}
+#p2{
+  color:cyan;
+  background-color:blue;
+}
+
